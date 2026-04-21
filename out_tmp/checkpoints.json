@@ -1,0 +1,4 @@
+{
+  "sa": "out_tmp\\sa_model.pt",
+  "xsa": "out_tmp\\xsa_model.pt"
+}
